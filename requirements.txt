@@ -149,7 +149,7 @@ lxml==4.9.2
     #   scrapy
 markupsafe==2.1.2
     # via jinja2
-marshmallow==3.20.2
+marshmallow==3.26.2
     # via dataclasses-json
 matplotlib==3.7.1
     # via
@@ -169,6 +169,7 @@ networkx==3.1
     # via
     #   -r requirements.in
     #   pyvis
+    #   raphtory
     #   torch
 nltk==3.8.1
     # via sentence-transformers
@@ -281,7 +282,9 @@ python-dateutil==2.8.2
 pytz==2023.3
     # via pandas
 pyvis==0.3.2
-    # via -r requirements.in
+    # via
+    #   -r requirements.in
+    #   raphtory
 pyyaml==6.0.1
     # via
     #   huggingface-hub
@@ -289,7 +292,7 @@ pyyaml==6.0.1
     #   transformers
 queuelib==1.6.2
     # via scrapy
-raphtory==0.2.0
+raphtory==0.4.3
     # via -r requirements.in
 referencing==0.33.0
     # via
